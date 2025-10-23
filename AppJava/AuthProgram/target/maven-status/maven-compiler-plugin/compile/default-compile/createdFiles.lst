@@ -1,0 +1,12 @@
+classes\Room.class
+classes\DbRoomDaoImpl.class
+classes\Launcher.class
+classes\RoomDao.class
+classes\UserDao.class
+classes\User.class
+classes\AppService.class
+classes\RoomsFrame.class
+classes\Db.class
+classes\RoomsFrame$1.class
+classes\DbUserDaoImpl.class
+classes\AuthFrame.class
